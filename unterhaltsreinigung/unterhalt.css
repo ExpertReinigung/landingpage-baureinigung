@@ -1,0 +1,31 @@
+/* Nur für die Landingpage Unterhaltsreinigung (Geschäftskunden) */
+/* Band: ruhig und gerade in Blau statt Absperrband (das passt nur zur Baustelle) */
+.band-zone{margin-block:0;padding-block:0}
+.band{background:var(--blau);transform:none;box-shadow:none;height:50px}
+.band__spur::before,.band__spur::after{display:none}
+.band__wort{color:#fff}
+.band__wort::after{background:#7ABBEA}
+/* Hinweis "nur Firmen" unter den Checks */
+.nur-firmen{margin:.2rem 0 0;font-size:.95rem;color:var(--tinte-2)}
+.nur-firmen b{color:var(--tinte)}
+.quiz__firma{margin:.3rem 0 0;font-size:.9rem;color:var(--tinte-2)}
+@media (max-width:760px){.hero .nur-firmen{display:none}}
+/* Kennen Sie das: Problem und Lösung nebeneinander */
+.probleme{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+@media (max-width:860px){.probleme{grid-template-columns:1fr}}
+.problem{background:#fff;padding:1.4rem 1.4rem 1.5rem;border:1px solid var(--linie)}
+.problem__alt{margin:0 0 .5rem;font-size:.85rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--tinte-3)}
+.problem__alt s{text-decoration-thickness:1.5px}
+.problem h3{margin:0 0 .4rem;font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.problem p{margin:0;color:var(--tinte-2);line-height:1.6}
+/* Bilder */
+.galerie{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:1rem}
+.galerie figure{margin:0;position:relative;overflow:hidden}
+.galerie img{display:block;width:100%;height:clamp(220px,26vw,380px);object-fit:cover}
+.galerie figcaption{margin-top:.5rem;font-weight:700;font-size:.92rem}
+@media (max-width:760px){.galerie{grid-template-columns:1fr 1fr;gap:.7rem}.galerie figure:first-child{grid-column:1/-1}.galerie img{height:200px}.galerie figcaption{font-size:.85rem}}
+/* Vorteile: 3 Spalten bei 6 Punkten */
+.vorteile--6{grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.vorteile--6{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.vorteile--6{grid-template-columns:1fr}}
+.zahl b{white-space:nowrap}
